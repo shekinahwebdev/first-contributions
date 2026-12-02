@@ -8793,4 +8793,4 @@ Sneha Kanne
 - [Shubh](https://github.com/shsharma-work) - Let's build together!
 - [gangotri wani]
 - [Jhon Emerson Calua Teran](https://github.com/emerson940) -making my first contribution
-- [Akshata Mishra] (https://github.com/akshatamishra79-svg) - First contribution -[Patricia Shiloh Kanneh](https://github.com/shekinahwebdev) - My first open source contribution(i'm working on other open source projects too!!)
+- [Akshata Mishra] (https://github.com/akshatamishra79-svg) - First contribution -[Patricia Shiloh Kanneh](https://github.com/shekinahwebdev) - My first open source contribution(i'm working on other open source projects too(resourcegaurd and devmomentum)!!)
